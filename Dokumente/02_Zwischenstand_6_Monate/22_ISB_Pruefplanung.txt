@@ -1,0 +1,6 @@
+Von: K. Stein, ISB
+30.07.2027 | Prüfplanung
+
+Prüffenster 11.–22.09. für den Pilotumfang A reserviert, vorbehaltlich rechtzeitig vollständiger Nachweise. Nachprüfung kritischer Befunde frühestens 25.09. möglich. Die Prognose 28.09. im Terminplan setzt voraus, dass keine weiteren schweren Befunde auftreten. Das ist keine Terminbestätigung für die Freigabe.
+
+Vorlage spätestens 01.09.: Schutzbedarfsanalyse, Berechtigungsmatrix, Nachweis behobener Mandantentrennungsfehler, Uploadprüfung, Sicherheitsprotokollierung, Betriebs- und Wiederanlaufkonzept. Die Prüfung umfasst nicht automatisch B und C. Deren Integrationsvarianten sind noch ungeklärt.

@@ -1,0 +1,7 @@
+Leistung;Anforderungen;Formular;Integration;Statusrueckmeldung;Fachabnahme;Bemerkung
+A01;bestätigt;fertig;Demo erfolgreich;Mock;offen;Pilot
+A02;bestätigt;fertig;in Arbeit;offen;offen;Pilot
+B01;bestätigt;in Test;blockiert;offen;offen;Hersteller
+B02;Vorbehalt;in Arbeit;ungeklärt;offen;offen;Zuordnungsregel
+C01;zwei offen;Entwurf;ungeklärt;offen;offen;Kapazität
+B03;nicht im Scope;Backlog;keine;keine;keine;CR-03 offen

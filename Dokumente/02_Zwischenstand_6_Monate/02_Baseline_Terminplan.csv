@@ -1,0 +1,9 @@
+ID;Meilenstein;Plantermin;Verantwortung;Abnahmebedingung
+M01;Projektorganisation besetzt;2027-02-28;PL;Rollen und Kernteam bestätigt
+M02;Anforderungen abgestimmt;2027-04-30;Fachkoordination;A B C Freigabe Kernanforderungen
+M03;Architekturentscheidung;2027-05-15;IT/LA;Architekturprotokoll freigegeben
+M04;Integrierter Prototyp;2027-06-30;IT;Anmeldung Formular Upload und Übergabe für A01 demonstriert
+M05;Fachtests abgeschlossen;2027-08-31;A/B/C;Abnahmereife je Leistung nachgewiesen
+M06;Datenschutz und Sicherheitsfreigaben;2027-09-30;DS/ISB;Schriftliche Freigaben für jeweiligen Umfang
+M07;Pilot A;2027-10-01;A/IT;A01 A02 im Pilot mit Freigaben
+M08;Produktivstart;2028-01-01;LA;Alle fünf Leistungen produktiv freigegeben

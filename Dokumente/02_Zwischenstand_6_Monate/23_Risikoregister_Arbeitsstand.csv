@@ -1,0 +1,10 @@
+ID;Beschreibung;Eintritt_1bis5;Auswirkung_1bis5;Status;Verantwortlich;Maßnahme
+R01;Hersteller API B1 verspätet;5;5;akut;IT Integration;Verbindliches Angebot und Rückfallvariante
+R02;Fachtestkapazität unzureichend;5;4;akut;Fachkoordinationen;Leitungsentscheidung Kapazität
+R03;Datenschutz und Security nicht rechtzeitig;4;5;offen;PL;Nachweise bis 01.09 und Nachtest
+R04;Unklare C1 Integration;4;4;offen;IT/C;Workshop 09.08
+R05;Kostenobergrenze überschritten;4;5;Prognoseabweichung;PL/Finanzen;Optionen kalkulieren und eskalieren
+R06;Nutzen nicht messbar;4;3;offen;Ministerium;Messkonzept
+R07;Erweiterung B03 ohne Beschluss;3;4;offen;PL;Change Control
+R08;Unterschiedliche fachliche Prozesse;3;3;offen;Fachkoordinationen;Statusmapping
+R09;Lastprofil fehlt;3;4;offen;IT/B;Lastprofil und Kriterien abstimmen

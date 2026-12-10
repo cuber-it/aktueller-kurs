@@ -1,0 +1,26 @@
+Test_ID;Leistung;Bereich;Ergebnis;Defect_ID;Teststufe
+T001;A01;Anmeldung;PASS;;Integration
+T002;A01;Pflichtfelder;PASS;;System
+T003;A01;Upload PDF;PASS;;System
+T004;A01;API Übergabe;PASS;;Integration
+T005;A01;Status aus Fachverfahren;BLOCKED;D101;End-to-End
+T006;A01;Mandantentrennung;FAIL;D104;Sicherheit
+T007;A01;Tastaturbedienung;FAIL;D105;Barrierefreiheit
+T008;A01;Wiederanlauf nach Timeout;NOT_RUN;;Integration
+T009;A02;Anmeldung;PASS;;Integration
+T010;A02;Pflichtfelder;PASS;;System
+T011;A02;Upload große Anlage;FAIL;D102;System
+T012;A02;Sonderzeichen Übergabe;FAIL;D103;Integration
+T013;A02;Status aus Fachverfahren;NOT_RUN;;End-to-End
+T014;A02;Mandantentrennung;BLOCKED;D104;Sicherheit
+T015;A02;Tastaturbedienung;PASS;;Barrierefreiheit
+T016;B01;Antragsformular;PASS;;System
+T017;B01;API Übergabe;BLOCKED;D106;Integration
+T018;B01;Statusrückmeldung;NOT_RUN;;End-to-End
+T019;B02;Antragsformular;PASS;;System
+T020;B02;Zuordnung ohne Aktenzeichen;FAIL;D107;System
+T021;B02;API Übergabe;NOT_RUN;;Integration
+T022;C01;Formularentwurf;NOT_RUN;;System
+T023;C01;Anlagen Nachreichung;BLOCKED;D108;System
+T024;C01;Benachrichtigung Vertretung;NOT_RUN;;System
+T025;ALLE;Lasttest;NOT_RUN;;Performance

@@ -1,0 +1,4 @@
+# Architekturboard – Entscheidung AR-07, 29.05.2027
+Bestätigte Fassung. Der Termin 15.05. wurde wegen fehlender Herstellerinformationen verschoben.
+Zentrales Webportal, gemeinsames Nutzerkonto, getrennte Mandanten, Adapter je Fachverfahren. FV-A1/A2 per API, für B1/B2/C1 Entscheidung nach Machbarkeitsnachweis. Strukturierte Übergabe als mögliche Rückfallvariante; Statusrückmeldung muss separat gelöst und getestet werden. Keine fachliche Prozessvereinheitlichung. Datenschutz und ISB waren beteiligt; die Architekturentscheidung ist keine Betriebsfreigabe.
+Anforderungen an Berechtigungen, Uploadprüfung, Statushistorie und Wiederanlauf in Detaildesign. Offene Punkte: Löschregeln, Lastprofil, Betriebskonzept, externe Schnittstellen. Architekturmeilenstein abgeschlossen mit offenen Folgeentscheidungen.

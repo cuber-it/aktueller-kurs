@@ -1,0 +1,3 @@
+Von: T. Brandt, IT
+27.07.2027 | Status für nächste Sitzung
+Das Portal steht im Wesentlichen. A01 ist integriert, A02 auf der Zielgeraden. Formulare B01 und B02 sind weit fortgeschritten, C01 hat noch einige fachliche Fragen. Wir sehen rund 80 Prozent Entwicklung erreicht (Schätzung aus Entwicklermeeting, nicht gewichtet). Unser Dashboard ist grün; aus technischer Sicht können wir den Oktobertermin halten, sofern Testslots und Freigaben klappen. Bitte nicht alle offenen Herstellerpunkte als Entwicklungsverzug des Portals bewerten. Die 80 Prozent beziehen sich ausdrücklich nur auf das Portalteam, nicht auf das Gesamtprojekt.

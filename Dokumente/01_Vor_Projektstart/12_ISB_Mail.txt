@@ -1,0 +1,6 @@
+Von: K. Stein, Informationssicherheitsbeauftragte
+27.11.2026 | Sicherheitsprüfungen
+
+Schutzbedarf, Berechtigungsmodell, sichere Übermittlung und Speicherung, Prüfung hochgeladener Dateien, nachvollziehbare Sicherheitsereignisse, Schwachstellen- und Störungsverfahren, Prüfplan vor Pilot. Nachweise anhand Architektur abstimmen; Zeit zur Behebung und Nachprüfung reservieren. Sicherheitskonzept und Prüftermin nicht bestätigt. Mitwirkung im September erscheint möglich, keine Freigabezusage.
+
+Vorhandene Nutzerkonto-Anbindung bedeutet nicht, dass die ganze Anwendung freigegeben ist. Auch Fachverfahren, Übergangslösungen und Betriebsprozesse eindeutig abgrenzen.

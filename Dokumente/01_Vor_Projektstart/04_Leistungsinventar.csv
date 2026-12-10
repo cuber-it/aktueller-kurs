@@ -1,0 +1,8 @@
+ID;Behörde;Leistung;Eingang_heute;Fälle_2025_ca;Fachverfahren;Schnittstellenstand
+A01;A;Ausstellung Bescheinigung;PDF/Post;2400;FV-A1;Dokumentiert
+A02;A;Ausnahmegenehmigung;PDF/E-Mail;800;FV-A2;Dokumentiert
+B01;B;Erstantrag Förderleistung;Webformular/Post;16000;FV-B1;Ungeklärt
+B02;B;Änderungsmitteilung;E-Mail/Post;9400;FV-B2;Ungeklärt
+C01;C;Registrierung Einrichtung;PDF/Post;650;FV-C1;Ungeklärt
+B03;B;Folgeantrag Förderleistung;Webformular;11000;FV-B1;Ungeklärt
+C02;C;Anforderung Zweitschrift;E-Mail;320;FV-C1;Ungeklärt

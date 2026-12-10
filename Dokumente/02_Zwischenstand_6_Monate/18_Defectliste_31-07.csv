@@ -1,0 +1,9 @@
+ID;Schweregrad;Status;Beschreibung;Verantwortlich;Ziel
+D101;hoch;offen;Status wird nur aus Mock geliefert;IT Adapter A;2027-08-11
+D102;hoch;in Arbeit;Upload größerer Anlagen scheitert;IT Portal;2027-08-08
+D103;mittel;in Arbeit;Sonderzeichen werden falsch übertragen;IT Adapter A;2027-08-11
+D104;kritisch;offen;Testrolle kann im Testsystem fremden Mandantenstatus sehen;IT Sicherheit;2027-08-07
+D105;hoch;offen;Fokusreihenfolge verhindert Bedienung des A01 Formulars per Tastatur;IT Portal;2027-08-15
+D106;hoch;blockiert;Test-API B1 nicht verfügbar;IT Integration B;offen
+D107;hoch;offen;B02 Meldung ohne Aktenzeichen nicht eindeutig zuordenbar;Fachkoordination B;2027-08-18
+D108;mittel;blockiert;Anforderung Nachreichung nicht abschließend geklärt;Fachkoordination C;2027-08-18

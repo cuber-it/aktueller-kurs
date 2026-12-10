@@ -1,0 +1,9 @@
+Rolle;Organisation;Bedarf_Stunden;Zugesagt_Stunden;Hinweis
+Fachtests A;A;120;80;Dritte Person ausgefallen
+Fachtests B;B;100;48;Urlaub und Förderperiode
+Fachtests C;C;60;24;Tagesgeschäft
+Testkoordination;IT;100;80;Parallelprojekt
+Adapterentwicklung;IT;240;200;Herstellerabhängig
+Security Engineering;IT;80;64;Nachtest kritisch
+Barrierefreiheitsprüfung;extern;40;40;Termin 21.08.
+Betriebsvorbereitung;IT;100;72;Schichtplan offen

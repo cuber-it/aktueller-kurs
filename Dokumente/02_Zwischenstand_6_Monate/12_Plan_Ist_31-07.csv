@@ -1,0 +1,9 @@
+ID;Plan;Ist_oder_Prognose;Status;Kommentar
+M01;2027-02-28;2027-02-24;abgeschlossen;Kernteam bestätigt
+M02;2027-04-30;2027-08-18;offen Prognose;C und B Restpunkte
+M03;2027-05-15;2027-05-29;abgeschlossen;Folgeentscheidungen offen
+M04;2027-06-30;2027-07-14;abgeschlossen;Mindestumfang A01 Demo
+M05;2027-08-31;2027-09-22;offen Prognose;Fachtests aller fünf
+M06;2027-09-30;2027-09-28;offen Prognose;Nur Pilot A realistisch prüfbar unter Bedingungen
+M07;2027-10-01;2027-10-01;offen Zieltermin;Keine Freigabe
+M08;2028-01-01;2028-01-01;offen Zieltermin;B und C Integration gefährdet

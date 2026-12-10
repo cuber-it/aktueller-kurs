@@ -1,0 +1,6 @@
+Leistung;Zeitraum;Anzahl;Messgröße;Wert;Einheit;Hinweis
+A01;Okt 2026;30;Eingang bis Bescheid Median;8;Kalendertage;Papier und PDF gemischt
+A02;Okt 2026;12;Eingang bis Bescheid Median;23;Kalendertage;Rückfragen enthalten
+B01;Nov 2026;50;aktive Bearbeitung Mittelwert;31;Minuten;keine Wartezeiten
+B02;Nov 2026;20;aktive Bearbeitung Mittelwert;18;Minuten;keine Wartezeiten
+C01;Nov 2026;8;ab Vollständigkeit bis Entscheidung Median;15;Arbeitstage;kleine Stichprobe

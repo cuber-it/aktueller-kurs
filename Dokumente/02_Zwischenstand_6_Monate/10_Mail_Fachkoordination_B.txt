@@ -1,0 +1,3 @@
+Von: R. Demir
+28.07.2027 | B1/B2
+FV-B1-Anbieter nennt Test-API frühestens 18.09., keine verbindliche Lieferzusage. B02 ist ohne eindeutiges Aktenzeichen nicht sauber zuordenbar; Fachregelentwurf ist noch offen. Fachtests im August sind wegen Urlaub und Förderperiode nur eingeschränkt möglich. Wir können im September zusätzlich zwei Wochen anbieten, wenn Leitung zustimmt. B03 steht im Backlog, wir hätten gern die Aufnahme beschlossen. Aus unserer Sicht ist der Januarstart gefährdet, wenn die API später kommt. Eine Dateiübergabe bedeutet zusätzliche Arbeit und löst den Status nicht automatisch.

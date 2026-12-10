@@ -1,0 +1,8 @@
+Von: L. Weber, Testkoordination
+31.07.2027 | an Projektleitung
+
+Der Testexport ist ein Ausschnitt aus dem laufenden System- und Integrationstest, kein vollständiger Abnahmetestkatalog. Bitte bei Kennzahlen unterscheiden: ausgeführt (PASS/FAIL), blockiert und noch nicht ausgeführt. Die Testfälle sind nicht nach Risiko oder Aufwand gewichtet; eine Quote allein ist keine Aussage zur Produktreife.
+
+D104 ist ein kritischer Befund in der synthetischen Testumgebung. Es gibt keinen Beleg, dass reale personenbezogene Daten offengelegt wurden. Dennoch muss der Fehler vor Freigabe behoben und nachgetestet werden. D105 betrifft eine zentrale Bedienfunktion. D101 ist keine kosmetische Abweichung: Ein Mock liefert keinen Nachweis der realen Statusintegration. Lastprofil und Grenzwerte sind noch nicht abgestimmt, daher wurde der Lasttest nicht begonnen.
+
+Vorschlag für Pilot-Gate: keine offenen kritischen Fehler, hohe Fehler bewertet und durch zuständige Fach-/Freigabestellen akzeptiert oder geschlossen; Nachweis End-to-End für A01 und A02; dokumentierte Fachabnahmen, Barrierefreiheitsprüfung, Sicherheits- und Datenschutzfreigaben, Betriebsbereitschaft. Das sind Vorschläge zur Abstimmung, nicht bereits genehmigte Abnahmekriterien.

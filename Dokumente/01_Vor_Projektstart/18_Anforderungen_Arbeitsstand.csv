@@ -1,0 +1,19 @@
+ID;Anforderung_oder_Wunsch;Quelle;Status
+R01;Gemeinsamer Zugang fünf Leistungen;HL-2026-41;beschlossen
+R02;Anmeldung vorhandenes Nutzerkonto;IT;zu konkretisieren
+R03;Browserformulare verständliche Benutzerführung;IT;fachlich gewünscht
+R04;Anlagen hochladen;A und C;fachlich gewünscht
+R05;Status anzeigen;Leitung und Beratung;fachlich gewünscht
+R06;Sachbearbeitung über neue Anträge informieren;C;fachlich gewünscht
+R07;Daten möglichst automatisch übertragen;A und IT;Machbarkeit offen
+R08;Barrierefreiheit berücksichtigen;Beratung und IT;Kriterien offen
+R09;Auch bei hoher Last schnell;B und IT;Lastprofil offen
+R10;Statusänderungen nachvollziehbar;IT;Aufbewahrung offen
+R11;Antrag ohne Nutzerkonto;Beratung;Vorschlag
+R12;Statusmail an Bürger;Beratung;Vorschlag Datenschutz offen
+R13;Entwurf speichern;Beratung;Vorschlag
+R14;Einheitliche fachliche Eingangsprüfung;A;Konflikt mit B
+R15;Mobile App;Skizze v03;ausgeschlossen
+R16;B03 im ersten Release;B;Änderungswunsch
+R17;Altaktenmigration;Skizze v03;ausgeschlossen
+R18;Papierweg parallel erhalten;Beratung;fachlich zu klären
