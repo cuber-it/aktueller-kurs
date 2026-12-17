@@ -1,0 +1,414 @@
+[
+  {
+    "id": "5-01",
+    "topic": "Klassen und Objekte",
+    "level": "Grundlagen",
+    "kind": "single",
+    "prompt": "Was beschreibt eine Klasse?",
+    "code": "",
+    "answers": [
+      1
+    ],
+    "explanation": "Eine Klasse definiert Verhalten und dient als Grundlage für Instanzen.",
+    "options": [
+      "Eine einzelne konkrete Instanz",
+      "Einen Typ mit gemeinsamem Verhalten",
+      "Nur eine Liste von Werten",
+      "Nur eine Funktion"
+    ]
+  },
+  {
+    "id": "5-02",
+    "topic": "Klassen und Objekte",
+    "level": "Grundlagen",
+    "kind": "fill",
+    "prompt": "Ergänze das Schlüsselwort zur Klassendefinition.",
+    "code": "___ Hund:\n    pass",
+    "answers": [
+      "class"
+    ],
+    "explanation": "class definiert eine Klasse."
+  },
+  {
+    "id": "5-03",
+    "topic": "Klassen und Objekte",
+    "level": "Grundlagen",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Hund:\n    pass\n\nrex = Hund()\nprint(isinstance(rex, Hund))",
+    "answers": [
+      "True"
+    ],
+    "explanation": "rex bezeichnet eine Instanz der Klasse Hund."
+  },
+  {
+    "id": "5-04",
+    "topic": "Klassen und Objekte",
+    "level": "Anwendung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Hund:\n    pass\n\na = Hund()\nb = Hund()\nprint(a is b)",
+    "answers": [
+      "False"
+    ],
+    "explanation": "Zwei Aufrufe erzeugen hier zwei verschiedene Instanzen."
+  },
+  {
+    "id": "5-05",
+    "topic": "Klassen und Objekte",
+    "level": "Grundlagen",
+    "kind": "multiple",
+    "prompt": "Welche Aussagen stimmen?",
+    "code": "",
+    "answers": [
+      0,
+      2
+    ],
+    "explanation": "Eine Klasse kann mehrere Instanzen haben; Methoden beschreiben Verhalten.",
+    "options": [
+      "Eine Klasse kann mehrere Instanzen haben",
+      "Jede Instanz braucht eine eigene Klassendefinition",
+      "Methoden können Verhalten beschreiben",
+      "Klassen ersetzen grundsätzlich alle Funktionen"
+    ]
+  },
+  {
+    "id": "5-06",
+    "topic": "Initialisierung und Attribute",
+    "level": "Grundlagen",
+    "kind": "single",
+    "prompt": "Wann wird __init__ bei dieser Klasse aufgerufen?",
+    "code": "class Hund:\n    def __init__(self):\n        self.alter = 0\n\nrex = Hund()",
+    "answers": [
+      1
+    ],
+    "explanation": "__init__ initialisiert die neu erzeugte Instanz.",
+    "options": [
+      "Beim Import von Python",
+      "Beim Aufruf Hund() nach der Objekterzeugung",
+      "Bei jedem Lesen von alter",
+      "Nur bei print(rex)"
+    ]
+  },
+  {
+    "id": "5-07",
+    "topic": "Initialisierung und Attribute",
+    "level": "Grundlagen",
+    "kind": "fill",
+    "prompt": "Ergänze den üblichen Namen des ersten Parameters.",
+    "code": "class Hund:\n    def __init__(___, name):\n        self.name = name",
+    "answers": [
+      "self"
+    ],
+    "explanation": "self bezeichnet die Instanz, für die die Methode aufgerufen wird."
+  },
+  {
+    "id": "5-08",
+    "topic": "Initialisierung und Attribute",
+    "level": "Grundlagen",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Hund:\n    def __init__(self, name):\n        self.name = name\n\nrex = Hund(\"Rex\")\nprint(rex.name)",
+    "answers": [
+      "Rex"
+    ],
+    "explanation": "Das Argument wird als Instanzattribut gespeichert."
+  },
+  {
+    "id": "5-09",
+    "topic": "Initialisierung und Attribute",
+    "level": "Anwendung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Hund:\n    def __init__(self, alter):\n        self.alter = alter\n\na = Hund(3)\nb = Hund(5)\na.alter += 1\nprint(a.alter, b.alter)",
+    "answers": [
+      "4 5"
+    ],
+    "explanation": "Die beiden Instanzen besitzen eigene Altersattribute."
+  },
+  {
+    "id": "5-10",
+    "topic": "Initialisierung und Attribute",
+    "level": "Anwendung",
+    "kind": "single",
+    "prompt": "Welche Ausnahme entsteht?",
+    "code": "class Hund:\n    def __init__(self, name):\n        self.name = name\n\nHund()",
+    "answers": [
+      0
+    ],
+    "explanation": "Das erforderliche Argument name fehlt.",
+    "options": [
+      "TypeError",
+      "ValueError",
+      "KeyError",
+      "Keine"
+    ]
+  },
+  {
+    "id": "5-11",
+    "topic": "Initialisierung und Attribute",
+    "level": "Anwendung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Hund:\n    def __init__(self, alter):\n        self.alter = alter\n\na = Hund(3)\nb = a\nb.alter = 7\nprint(a.alter)",
+    "answers": [
+      "7"
+    ],
+    "explanation": "a und b bezeichnen dieselbe Instanz, keine Kopie."
+  },
+  {
+    "id": "5-12",
+    "topic": "Methoden und Zustand",
+    "level": "Grundlagen",
+    "kind": "fill",
+    "prompt": "Ergänze den Zugriff auf das eigene Attribut.",
+    "code": "class Hund:\n    def geburtstag(self):\n        ___.alter += 1",
+    "answers": [
+      "self"
+    ],
+    "explanation": "Über self wird der Zustand der aktuellen Instanz geändert."
+  },
+  {
+    "id": "5-13",
+    "topic": "Methoden und Zustand",
+    "level": "Anwendung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Zaehler:\n    def __init__(self):\n        self.wert = 0\n\n    def weiter(self):\n        self.wert += 1\n\nz = Zaehler()\nz.weiter()\nz.weiter()\nprint(z.wert)",
+    "answers": [
+      "2"
+    ],
+    "explanation": "Jeder Aufruf erhöht den gespeicherten Wert um eins."
+  },
+  {
+    "id": "5-14",
+    "topic": "Methoden und Zustand",
+    "level": "Anwendung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Rechteck:\n    def __init__(self, b, h):\n        self.b = b\n        self.h = h\n\n    def flaeche(self):\n        return self.b * self.h\n\nprint(Rechteck(4, 3).flaeche())",
+    "answers": [
+      "12"
+    ],
+    "explanation": "Die Methode berechnet das Produkt der beiden Attribute."
+  },
+  {
+    "id": "5-15",
+    "topic": "Methoden und Zustand",
+    "level": "Anwendung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Zaehler:\n    def __init__(self):\n        self.wert = 0\n\n    def weiter(self):\n        self.wert += 1\n\nz = Zaehler()\nprint(z.weiter())",
+    "answers": [
+      "None"
+    ],
+    "explanation": "Die Methode ändert den Zustand, gibt aber keinen Wert explizit zurück."
+  },
+  {
+    "id": "5-16",
+    "topic": "Methoden und Zustand",
+    "level": "Grundlagen",
+    "kind": "single",
+    "prompt": "Wie wird eine Instanzmethode normalerweise aufgerufen?",
+    "code": "class Hund:\n    def bellen(self):\n        return \"Wuff\"\n\nrex = Hund()",
+    "answers": [
+      2
+    ],
+    "explanation": "Beim Aufruf über rex wird die Instanz automatisch als erstes Argument gebunden.",
+    "options": [
+      "rex.bellen(self)",
+      "Hund.bellen()",
+      "rex.bellen()",
+      "rex.bellen"
+    ]
+  },
+  {
+    "id": "5-17",
+    "topic": "Methoden und Zustand",
+    "level": "Anwendung",
+    "kind": "fill",
+    "prompt": "Ergänze den Aufruf der Methode.",
+    "code": "class Hund:\n    def bellen(self):\n        return \"Wuff\"\n\nrex = Hund()\nprint(___)",
+    "answers": [
+      "rex.bellen()",
+      "Hund.bellen(rex)"
+    ],
+    "explanation": "Die gebundene Methode oder die Funktion mit expliziter Instanz liefert Wuff."
+  },
+  {
+    "id": "5-18",
+    "topic": "Methoden und Zustand",
+    "level": "Anwendung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Hund:\n    def __init__(self, name):\n        self.name = name\n\n    def ruf(self, wort):\n        return f\"{self.name}: {wort}\"\n\nprint(Hund(\"Rex\").ruf(\"Wuff\"))",
+    "answers": [
+      "Rex: Wuff"
+    ],
+    "explanation": "Die Methode verwendet ein Instanzattribut und ein zusätzliches Argument."
+  },
+  {
+    "id": "5-19",
+    "topic": "Objektausgabe",
+    "level": "Grundlagen",
+    "kind": "single",
+    "prompt": "Welchen Typ muss __str__ zurückgeben?",
+    "code": "",
+    "answers": [
+      0
+    ],
+    "explanation": "__str__ muss einen String liefern.",
+    "options": [
+      "str",
+      "int",
+      "list",
+      "None"
+    ]
+  },
+  {
+    "id": "5-20",
+    "topic": "Objektausgabe",
+    "level": "Anwendung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Hund:\n    def __init__(self, name):\n        self.name = name\n\n    def __str__(self):\n        return self.name\n\nprint(Hund(\"Rex\"))",
+    "answers": [
+      "Rex"
+    ],
+    "explanation": "print verwendet hier die von __str__ gelieferte Darstellung."
+  },
+  {
+    "id": "5-21",
+    "topic": "Objektausgabe",
+    "level": "Grundlagen",
+    "kind": "fill",
+    "prompt": "Ergänze den Methodennamen für eine lesbare str()-Darstellung.",
+    "code": "class Hund:\n    def ___(self):\n        return \"Hund\"",
+    "answers": [
+      "__str__"
+    ],
+    "explanation": "__str__ definiert die lesbare Stringdarstellung."
+  },
+  {
+    "id": "5-22",
+    "topic": "Kapselung",
+    "level": "Grundlagen",
+    "kind": "single",
+    "prompt": "Was signalisiert ein Attributname wie _stand?",
+    "code": "",
+    "answers": [
+      1
+    ],
+    "explanation": "Ein führender Unterstrich kennzeichnet eine nicht öffentliche Schnittstelle per Konvention.",
+    "options": [
+      "Zugriff ist technisch unmöglich",
+      "Das Attribut ist für internen Gebrauch vorgesehen",
+      "Das Attribut ist eine Konstante",
+      "Das Attribut gehört zwingend der Klasse"
+    ]
+  },
+  {
+    "id": "5-23",
+    "topic": "Kapselung",
+    "level": "Anwendung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Konto:\n    def __init__(self):\n        self._stand = 0\n\n    def einzahlen(self, betrag):\n        if betrag > 0:\n            self._stand += betrag\n\nk = Konto()\nk.einzahlen(10)\nk.einzahlen(-3)\nprint(k._stand)",
+    "answers": [
+      "10"
+    ],
+    "explanation": "Die Methode weist negative Beträge ab, indem sie den Zustand unverändert lässt."
+  },
+  {
+    "id": "5-24",
+    "topic": "Klassenattribute",
+    "level": "Vertiefung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Hund:\n    beine = 4\n\na = Hund()\nb = Hund()\na.beine = 3\nprint(a.beine, b.beine, Hund.beine)",
+    "answers": [
+      "3 4 4"
+    ],
+    "explanation": "Die Zuweisung an a erzeugt hier ein Instanzattribut, das das Klassenattribut verdeckt."
+  },
+  {
+    "id": "5-25",
+    "topic": "Klassenattribute",
+    "level": "Vertiefung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Hund:\n    tricks = []\n\na = Hund()\nb = Hund()\na.tricks.append(\"Sitz\")\nprint(b.tricks)",
+    "answers": [
+      "['Sitz']"
+    ],
+    "explanation": "Beide Instanzen greifen auf dieselbe veränderliche Liste der Klasse zu."
+  },
+  {
+    "id": "5-26",
+    "topic": "Initialisierung und Attribute",
+    "level": "Anwendung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Hund:\n    def __init__(self):\n        self.tricks = []\n\na = Hund()\nb = Hund()\na.tricks.append(\"Sitz\")\nprint(b.tricks)",
+    "answers": [
+      "[]"
+    ],
+    "explanation": "Jeder Aufruf von __init__ erzeugt eine eigene Liste."
+  },
+  {
+    "id": "5-27",
+    "topic": "Vererbung und Polymorphie",
+    "level": "Vertiefung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Tier:\n    def laut(self):\n        return \"?\"\n\nclass Hund(Tier):\n    def laut(self):\n        return \"Wuff\"\n\nprint(Hund().laut())",
+    "answers": [
+      "Wuff"
+    ],
+    "explanation": "Die Unterklasse überschreibt die Methode der Basisklasse."
+  },
+  {
+    "id": "5-28",
+    "topic": "Vererbung und Polymorphie",
+    "level": "Vertiefung",
+    "kind": "output",
+    "prompt": "Was wird ausgegeben?",
+    "code": "class Hund:\n    def laut(self):\n        return \"Wuff\"\n\nclass Katze:\n    def laut(self):\n        return \"Miau\"\n\nfor tier in [Hund(), Katze()]:\n    print(tier.laut())",
+    "answers": [
+      "Wuff\nMiau"
+    ],
+    "explanation": "Beide Objekte unterstützen denselben Methodenaufruf; eine gemeinsame Basisklasse ist dafür nicht nötig."
+  },
+  {
+    "id": "5-29",
+    "topic": "Objekte testen",
+    "level": "Anwendung",
+    "kind": "fill",
+    "prompt": "Ergänze die Prüfmethode für den erwarteten Wert.",
+    "code": "self.___(rechteck.flaeche(), 12)",
+    "answers": [
+      "assertEqual"
+    ],
+    "explanation": "assertEqual vergleicht den tatsächlichen mit dem erwarteten Wert."
+  },
+  {
+    "id": "5-30",
+    "topic": "Objekte testen",
+    "level": "Anwendung",
+    "kind": "multiple",
+    "prompt": "Welche Fälle sind für einen Zähler mit Startwert 0 und Methode weiter() sinnvoll?",
+    "code": "",
+    "answers": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Initialzustand, Zustandsänderung und Unabhängigkeit sind prüfbare Anforderungen.",
+    "options": [
+      "Startwert ist 0",
+      "Nach zwei Aufrufen ist der Wert 2",
+      "Alle Tests müssen dasselbe Objekt verändern",
+      "Zwei neu erzeugte Zähler haben unabhängigen Zustand"
+    ]
+  }
+]

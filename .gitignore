@@ -1,0 +1,75 @@
+# Python-Bytecode und Caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Virtuelle Umgebungen
+.venv/
+venv/
+env/
+ENV/
+__pypackages__/
+
+# Lokale Zugangsdaten
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Build- und Paketartefakte
+/build/
+/dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Test- und Coverage-Ausgaben
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Notebook-Zwischenstände
+.ipynb_checkpoints/
+
+# Lokale IDE-Einstellungen
+.idea/
+.vscode/settings.json
+*.code-workspace
+
+# Temporäre Dateien und Betriebssystemreste
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Von Kursbeispielen erzeugte Dateien
+/person.json
+/tag2/person.json
+/config.yaml
+/tag2/config.yaml
+/kurs.db
+/kurs.db-*
+/tag2/kurs.db
+/tag2/kurs.db-*
+/converted.data
+/tag2/converted.data
+/tag2/experimente/converted.data
+/tag3/ausgabe/
+/tag4/ausgabe/
+
+# Private Kursgrafiken
+*.[pP][nN][gG]
+
+# Kursfolien versionieren
+!/folien/**/*.[pP][nN][gG]
