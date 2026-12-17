@@ -12,3 +12,8 @@ Erzeuge einen Geldautomaten mit einem Anfangsbestand von 5.000 Euro und teste se
 Zusatzaufgabe: Ermittle bei der Auszahlung die benötigte Anzahl an 50-, 20-, 10- und 5-Euro-Scheinen.
 
 Bearbeitungszeit: ca. 15–20 Minuten.
+
+class GeldAutomat:
+    pass
+
+    
