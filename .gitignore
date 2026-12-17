@@ -73,3 +73,6 @@ Desktop.ini
 
 # Kursfolien versionieren
 !/folien/**/*.[pP][nN][gG]
+
+# Mitgelieferte Logdatei für die Kursbeispiele
+!/materialien/small_sample.log
